@@ -4,14 +4,7 @@
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[Customer form] --> B[Encode<br/>gender, country]
-    B --> C[Scale<br/>12 features]
-    C --> D[Dense 64 · ReLU]
-    D --> E[Dense 32 · ReLU]
-    E --> F[Churn probability]
-```
+<p align="center"><img src="how_it_works.svg" alt="Customer form, encoding, scaling, two dense layers, churn probability" width="100%"></p>
 
 | | |
 |---|---|

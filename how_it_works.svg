@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="130" viewBox="0 0 1120 130" role="img" aria-label="Customer form, encode, scale, two dense layers, churn probability" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7cc4ff"/></marker></defs>
+<rect width="1120" height="130" rx="16" fill="#0b1220"/>
+<path d="M180 65H213" fill="none" stroke="#7cc4ff" stroke-width="2" marker-end="url(#a)"/>
+<path d="M385 65H418" fill="none" stroke="#7cc4ff" stroke-width="2" marker-end="url(#a)"/>
+<path d="M560 65H593" fill="none" stroke="#7cc4ff" stroke-width="2" marker-end="url(#a)"/>
+<path d="M725 65H758" fill="none" stroke="#7cc4ff" stroke-width="2" marker-end="url(#a)"/>
+<path d="M890 65H923" fill="none" stroke="#7cc4ff" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="30" width="160" height="70" rx="10" fill="#16233c" stroke="#3b5478" stroke-width="1.5"/>
+<text x="100.0" y="71.0" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Customer form</text>
+<rect x="215" y="30" width="170" height="70" rx="10" fill="#16233c" stroke="#3b5478" stroke-width="1.5"/>
+<text x="300.0" y="62.0" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Encode</text>
+<text x="300.0" y="83.0" text-anchor="middle" font-size="14" fill="#a3b4cc">gender, country</text>
+<rect x="420" y="30" width="140" height="70" rx="10" fill="#16233c" stroke="#3b5478" stroke-width="1.5"/>
+<text x="490.0" y="62.0" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Scale</text>
+<text x="490.0" y="83.0" text-anchor="middle" font-size="14" fill="#a3b4cc">12 features</text>
+<rect x="595" y="30" width="130" height="70" rx="10" fill="#16233c" stroke="#3b5478" stroke-width="1.5"/>
+<text x="660.0" y="62.0" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Dense 64</text>
+<text x="660.0" y="83.0" text-anchor="middle" font-size="14" fill="#a3b4cc">ReLU</text>
+<rect x="760" y="30" width="130" height="70" rx="10" fill="#16233c" stroke="#3b5478" stroke-width="1.5"/>
+<text x="825.0" y="62.0" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Dense 32</text>
+<text x="825.0" y="83.0" text-anchor="middle" font-size="14" fill="#a3b4cc">ReLU</text>
+<rect x="925" y="30" width="175" height="70" rx="10" fill="#7cc4ff" stroke="#7cc4ff" stroke-width="1.5"/>
+<text x="1012.5" y="62.0" text-anchor="middle" font-size="18" font-weight="700" fill="#06121f">Churn probability</text>
+<text x="1012.5" y="83.0" text-anchor="middle" font-size="14" fill="#123049">0 to 1</text>
+</svg>
